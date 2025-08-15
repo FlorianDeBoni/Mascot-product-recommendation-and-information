@@ -1,0 +1,19 @@
+# frontend/nginx.conf.template
+worker_processes 4;
+
+events { worker_connections 1024; }
+
+http {
+  include mime.types;
+
+  server {
+    listen ${FRONTEND_PORT};
+
+    root /usr/share/nginx/html;
+    index index.html;
+
+    location / {
+      try_files $uri $uri/ /index.html;
+    }
+  }
+}

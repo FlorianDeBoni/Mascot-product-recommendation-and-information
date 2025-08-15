@@ -1,0 +1,34 @@
+{
+    "recommendation": {
+        "extractedKeywords":[{
+            "title":"Keywords",
+            "value":"A list of extracted keywords from the request. Leave empty if no keywords are found"
+        }],
+        "rerouting":[{
+            "title":"Request type",
+            "value":"The identified request type"
+        },
+        {
+            "title":"Rerouting message",
+            "value":"The message to show to the user. Leave empty if the request type is \"recommendation\""
+        }],
+        "Filter": [{
+            "title":"keywords",
+            "value":"List of {attribute_name} values to keep"
+        }]
+    },
+    "information": {
+        "extractingID": [{
+            "title":"ids",
+            "value":"A list of extracted product IDs from the request"
+        }],
+        "rerouting":[{
+            "title":"Request type",
+            "value":"The identified request type"
+        },
+        {
+            "title":"Rerouting message",
+            "value":"The message to show to the user"
+        }]   
+    }
+}
